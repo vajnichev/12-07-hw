@@ -146,3 +146,5 @@ master-slave режим для обеспечения оптимальной п�
 
 Работает в режиме master-slave для быстрой обработки большого количества запросов на чтение.
 
+![horizshard](https://github.com/vajnichev/12-07-hw/blob/main/img/2-horizshard.png)
+![vertshard](https://github.com/vajnichev/12-07-hw/blob/main/img/2-vertshard.png)
